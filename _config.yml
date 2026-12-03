@@ -10,7 +10,7 @@ locale: "en-US"
 title: "Ahmed Hassan"
 title_separator: ""
 name: &name "Ahmed Hassan"
-description: &description "Data Engineer at United Nation's FAO"
+description: &description "Senior Cloud Data Engineer at FAO of the United Nations"
 url: https://ahmed-hassan19.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl: "" # the subpath of your site, e.g. "/blog"
 repository: "ahmed-hassan19/ahmed-hassan19.github.io"
@@ -79,11 +79,11 @@ analytics:
 # Site Author
 author:
   avatar: "ahmed.png"
-  bio: "Data Engineer at United Nation's FAO"
+  bio: "Senior Cloud Data Engineer at FAO of the United Nations"
   location: "Egypt"
   employer:
   googlescholar: "http://scholar.google.com/citations?user=LFTK5C8AAAAJ&hl=en"
-  email: "s-ahmed_hassan@zewailcity.edu.eg"
+  email: "abohassan12797@gmail.com"
   researchgate: # example: "https://www.researchgate.net/profile/yourprofile"
   uri:
   bitbucket:

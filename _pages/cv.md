@@ -10,9 +10,10 @@ redirect_from:
 
 ## Current Role
 
-* United Nation's FAO, Remote, Jan 2022 - Present
-  * Cloud Data Engineer
-    * Utilizing Google Cloud Platform (GCP) to design robust data pipelines, optimize data architectures, develop APIs, and ensure a seamless flow of information to support dashboarding and other decision-making processes.
+* FAO of the United Nations, Remote, Jan 2022 - Present
+  * Senior Cloud Data Engineer
+    * Build and maintain data and geospatial pipelines and infrastructure on Google Cloud Platform (GCP), including FAO's BigQuery Data Warehouse and APIs, the DPG-verified [GeoID](https://github.com/openforis/geoid) service, STAC services, and metadata catalogs (CKAN and PyCSW).
+    * Handle cloud infrastructure, monitoring, performance optimization, analytics, dashboarding, and reporting.
 
 ## Education
 
@@ -23,19 +24,25 @@ redirect_from:
 
 * Egypt's Information Technology Institute (ITI), Seasonal, Nov 2021 - Jan 2022 and Jun 2022 - Aug 2022
   * Freelancing Mentor
-    * Conduct sessions to help 40+ ITI alumni to exploit a 9-month technical training start their freelancing careers.
+    * Ran mentoring sessions helping 40+ ITI alumni turn their 9-month technical training into freelancing careers.
 * Udacity, Remote, Aug 2020 - May 2023
   * Freelancer Guru
-    * Provide support to thousands of Egyptian students at Udacity & ITI's EGFWD initiative through live webinars and Q&A sessions.
+    * Supported 1,000+ Egyptian students in Udacity and ITI's EGFWD initiative through live webinars and Q&A sessions.
 * Upwork, Remote, Dec 2019 - Jan 2022
   * Freelance Machine Learning Engineer
-    * With focus on NLP
+    * Completed 69 projects with a 100% Job Success Score, focusing on NLP and machine learning.
 
 ## Academic Experience
 
 * Zewail City of Science and Technology, Giza, Egypt, Dec 2020 - Nov 2021
-  * An extension to the work done during my internship on Dynamic Arabic Sign Language Recognition.
-  * Apply the new state-of-the-art model to Arabic dialects (Egyptian's and UAE's).
+  * Extended prior internship work on Dynamic Arabic Sign Language Recognition.
+  * Applied the model to Egyptian and UAE Arabic sign language dialects.
 * Zewail City of Science and Technology, Giza, Egypt, Jul 2020 - Nov 2020
   * Deep Learning Intern
-    * Managed to introduce a new state-of-the-art accuracy (by a margin of 23.2%) in Dynamic American Sign Language Recognition on the MS-ASL dataset.
+    * Improved Dynamic American Sign Language Recognition accuracy by 23.2% on the MS-ASL dataset.
+
+## Selected Publications
+
+* [Finding Authentic Counterhate Arguments: A Case Study with Public Figures](/publication/2023-12-finding-authentic-counterhate-arguments-a-case-study-with-public-figures) (EMNLP 2023)
+* [Not All Counterhate Tweets Elicit the Same Replies: A Fine-Grained Analysis](/publication/2023-7-not-all-counterhate-tweets-elicit-the-same-replies-a-fine-grained-analysis) (*SEM 2023)
+* [Enhanced Dynamic Sign Language Recognition using SlowFast Networks](/publication/2021_dec_enhanced_dynamic_sign_language_recognition_slowfast_networks) (IEEE ICENCO 2021)
